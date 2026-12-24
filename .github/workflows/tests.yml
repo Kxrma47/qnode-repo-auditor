@@ -27,7 +27,7 @@ jobs:
       QNODE_TEST_POSTGRES_URL: postgresql://postgres:qnode_ci_only@127.0.0.1:5432/qnode_ci_only
     strategy:
       matrix:
-        python-version: ["3.11", "3.12", "3.14"]
+        python-version: ["3.11", "3.12", "3.14", "3.15"]
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
