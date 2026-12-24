@@ -13,7 +13,7 @@ authors = [{ name = "Mahidul Haque" }]
 dependencies = [
   "certifi>=2025.1.31",
   "Flask>=3.0,<4",
-  "gunicorn>=23,<27",
+  "gunicorn>=23,<28",
   "PyJWT[crypto]>=2.8,<3",
   "psycopg[binary]>=3.2,<4",
   "requests>=2.31,<3",
